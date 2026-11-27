@@ -1,0 +1,429 @@
+{
+  "name": "Midnight Blue",
+  "description": "ryo theme",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "uhpic",
+      "discord_id": "uhpic"
+    }
+  ],
+  "semanticColors": {
+    "ANDROID_RIPPLE": [
+      "#263B60"
+    ],
+    "CONTEXT_MENU_BACKDROP_BACKGROUND": [
+      "#4269A566"
+    ],
+    "CHAT_BACKGROUND": [
+      "#080B14B3"
+    ],
+    "BACKGROUND_ACCENT": [
+      "#78A9E8"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#080B14"
+    ],
+    "BACKGROUND_MENTIONED": [
+      "#4269A533"
+    ],
+    "BACKGROUND_MENTIONED_HOVER": [
+      "#4269A54D"
+    ],
+    "BACKGROUND_MESSAGE_HOVER": [
+      "#151D30"
+    ],
+    "BACKGROUND_NESTED_FLOATING": [
+      "#080B14"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#080B14B3"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#151D30B3"
+    ],
+    "BACKGROUND_MODIFIER_ACCENT": [
+      "#1B2741"
+    ],
+    "BACKGROUND_MODIFIER_ACTIVE": [
+      "#263B60"
+    ],
+    "BACKGROUND_MODIFIER_HOVER": [
+      "#151D30"
+    ],
+    "BACKGROUND_MODIFIER_SELECTED": [
+      "#263B60"
+    ],
+    "BACKGROUND_PRIMARY": [
+      "#080B14B3"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#0E1424B3"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#151D30B3"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#1B2741B3"
+    ],
+    "BG_BASE_PRIMARY": [
+      "#080B14B3"
+    ],
+    "BG_BASE_SECONDARY": [
+      "#0E1424B3"
+    ],
+    "BG_BASE_TERTIARY": [
+      "#151D30"
+    ],
+    "BG_BACKDROP": [
+      "#080B1499"
+    ],
+    "HOME_BACKGROUND": [
+      "#0E1424B3"
+    ],
+    "BORDER_FAINT": [
+      "#1B2741"
+    ],
+    "BORDER_STRONG": [
+      "#263B60"
+    ],
+    "BORDER_SUBTLE": [
+      "#0E1424"
+    ],
+    "CARD_SECONDARY_BG": [
+      "#151D30"
+    ],
+    "CARD_PRIMARY_BG": [
+      "#1B2741"
+    ],
+    "CHANNEL_ICON": [
+      "#78A9E8"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#151D30"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#C5D6ED"
+    ],
+    "EMBED_BACKGROUND": [
+      "#151D30"
+    ],
+    "HEADER_PRIMARY": [
+      "#E3ECF8"
+    ],
+    "HEADER_SECONDARY": [
+      "#C5D6ED"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#E3ECF8"
+    ],
+    "INTERACTIVE_HOVER": [
+      "#C5D6ED"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#8DA3C4"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#C5D6ED"
+    ],
+    "MENTION_BACKGROUND": [
+      "#4269A533"
+    ],
+    "MENTION_FOREGROUND": [
+      "#78A9E8"
+    ],
+    "REDESIGN_ACTIVITY_CARD_BACKGROUND": [
+      "#080B14"
+    ],
+    "REDESIGN_ACTIVITY_CARD_BACKGROUND_PRESSED": [
+      "#151D30"
+    ],
+    "REDESIGN_BUTTON_SECONDARY_ALT_BACKGROUND": [
+      "#263B60"
+    ],
+    "REDESIGN_BUTTON_SECONDARY_BACKGROUND": [
+      "#263B60"
+    ],
+    "REDESIGN_BUTTON_SECONDARY_BORDER": [
+      "#080B14"
+    ],
+    "REDESIGN_BUTTON_DANGER_BACKGROUND": [
+      "#E5484D"
+    ],
+    "REDESIGN_CHANNEL_CATEGORY_NAME_TEXT": [
+      "#78A9E8"
+    ],
+    "REDESIGN_CHANNEL_NAME_TEXT": [
+      "#E3ECF8"
+    ],
+    "REDESIGN_CHAT_INPUT_BACKGROUND": [
+      "#151D30"
+    ],
+    "SPOILER_HIDDEN_BACKGROUND": [
+      "#263B60"
+    ],
+    "STATUS_DANGER": [
+      "#E5484D"
+    ],
+    "STATUS_DANGER_BACKGROUND": [
+      "#E5484D"
+    ],
+    "STATUS_DANGER_TEXT": [
+      "#080B14"
+    ],
+    "POLLS_NORMAL_FILL_HOVER": [
+      "#151D30"
+    ],
+    "POLLS_NORMAL_IMAGE_BACKGROUND": [
+      "#080B14"
+    ],
+    "POLLS_VICTOR_FILL": [
+      "#4269A5"
+    ],
+    "TEXT_LINK": [
+      "#78A9E8"
+    ],
+    "TEXT_MUTED": [
+      "#8DA3C4"
+    ],
+    "TEXT_NORMAL": [
+      "#C5D6ED"
+    ],
+    "TEXT_PRIMARY": [
+      "#E3ECF8"
+    ],
+    "TEXT_SECONDARY": [
+      "#C5D6ED"
+    ],
+    "SCROLLBAR_THIN_THUMB": [
+      "#4269A5"
+    ],
+    "SCROLLBAR_THIN_TRACK": [
+      "transparent"
+    ],
+    "SCROLLBAR_AUTO_THUMB": [
+      "#263B60"
+    ],
+    "SCROLLBAR_AUTO_TRACK": [
+      "transparent"
+    ],
+    "KEYBOARD": [
+      "#080B14"
+    ],
+    "PANEL_BG": [
+      "#0E1424B3"
+    ],
+    "BACKGROUND_BASE_LOWEST": [
+      "#0E1424B3"
+    ],
+    "REPLY_BAR": [
+      "#78A9E8"
+    ],
+    "REDESIGN_BUTTON_PRIMARY_BACKGROUND": [
+      "#4269A5"
+    ],
+    "REDESIGN_BUTTON_PRIMARY_BORDER": [
+      "#4269A5"
+    ],
+    "REDESIGN_BUTTON_PRIMARY_PRESSED_BACKGROUND": [
+      "#34548A"
+    ],
+    "REDESIGN_BUTTON_PRIMARY_PRESSED_BORDER": [
+      "#34548A"
+    ],
+    "REDESIGN_BUTTON_PRIMARY_ALT_BACKGROUND": [
+      "#4269A5"
+    ],
+    "BUTTON_BACKGROUND_BRAND": [
+      "#4269A5"
+    ],
+    "TEXT_BRAND": [
+      "#78A9E8"
+    ],
+    "MESSAGE_MENTIONED_BACKGROUND_DEFAULT": [
+      "#4269A533"
+    ],
+    "MESSAGE_MENTIONED_BACKGROUND_HOVER": [
+      "#4269A54D"
+    ],
+    "MESSAGE_HIGHLIGHT_BACKGROUND_DEFAULT": [
+      "#78A9E833"
+    ],
+    "MESSAGE_HIGHLIGHT_BACKGROUND_HOVER": [
+      "#78A9E84D"
+    ],
+    "KEYWORD_HIGHLIGHT_BACKGROUND": [
+      "#4269A54D"
+    ]
+  },
+  "rawColors": {
+    "BLUE_260": "#C5D6ED",
+    "BLUE_300": "#C5D6ED",
+    "BLUE_330": "#C5D6ED",
+    "BLUE_345": "#E3ECF8",
+    "BLUE_360": "#263B60",
+    "BLUE_400": "#4269A5",
+    "BLUE_430": "#151D30",
+    "BLUE_460": "#080B14",
+    "BLUE_500": "#0E1424",
+    "BLUE_530": "#0E1424",
+    "BLUE_560": "#080B14",
+    "BLUE_600": "#0E1424",
+    "BLUE_630": "#0E1424",
+    "BLUE_660": "#0E1424",
+    "BLUE_700": "#0E1424",
+    "ORANGE_260": "#C5D6ED",
+    "ORANGE_300": "#C5D6ED",
+    "ORANGE_330": "#C5D6ED",
+    "ORANGE_345": "#E3ECF8",
+    "ORANGE_360": "#263B60",
+    "ORANGE_400": "#4269A5",
+    "ORANGE_430": "#151D30",
+    "ORANGE_460": "#080B14",
+    "ORANGE_500": "#0E1424",
+    "ORANGE_530": "#0E1424",
+    "ORANGE_560": "#080B14",
+    "ORANGE_600": "#0E1424",
+    "ORANGE_630": "#0E1424",
+    "ORANGE_660": "#0E1424",
+    "ORANGE_700": "#0E1424",
+    "YELLOW_260": "#C5D6ED",
+    "YELLOW_300": "#C5D6ED",
+    "YELLOW_330": "#C5D6ED",
+    "YELLOW_345": "#E3ECF8",
+    "YELLOW_360": "#263B60",
+    "YELLOW_400": "#4269A5",
+    "YELLOW_430": "#151D30",
+    "YELLOW_460": "#080B14",
+    "YELLOW_500": "#0E1424",
+    "YELLOW_530": "#0E1424",
+    "YELLOW_560": "#080B14",
+    "YELLOW_600": "#0E1424",
+    "YELLOW_630": "#0E1424",
+    "YELLOW_660": "#0E1424",
+    "YELLOW_700": "#0E1424",
+    "GREEN_260": "#C5D6ED",
+    "GREEN_300": "#C5D6ED",
+    "GREEN_330": "#C5D6ED",
+    "GREEN_345": "#E3ECF8",
+    "GREEN_360": "#263B60",
+    "GREEN_400": "#4269A5",
+    "GREEN_430": "#151D30",
+    "GREEN_460": "#080B14",
+    "GREEN_500": "#0E1424",
+    "GREEN_530": "#0E1424",
+    "GREEN_560": "#080B14",
+    "GREEN_600": "#0E1424",
+    "GREEN_630": "#0E1424",
+    "GREEN_660": "#0E1424",
+    "GREEN_700": "#0E1424",
+    "BRAND_200": "#C5D6ED",
+    "BRAND_260": "#C5D6ED",
+    "BRAND_300": "#C5D6ED",
+    "BRAND_330": "#C5D6ED",
+    "BRAND_345": "#E3ECF8",
+    "BRAND_360": "#E3ECF8",
+    "BRAND_400": "#C5D6ED",
+    "BRAND_430": "#151D30",
+    "BRAND_460": "#151D30",
+    "BRAND_500": "#4269A5",
+    "BRAND_530": "#151D30",
+    "BRAND_560": "#E3ECF8",
+    "BRAND_600": "#0E1424",
+    "BRAND_630": "#0E1424",
+    "BRAND_660": "#0E1424",
+    "BRAND_700": "#0E1424",
+    "BRAND_730": "#080B14",
+    "PRIMARY_100": "#E3ECF8",
+    "PRIMARY_200": "#E3ECF8",
+    "PRIMARY_300": "#C5D6ED",
+    "PRIMARY_330": "#C5D6ED",
+    "PRIMARY_360": "#E3ECF8",
+    "PRIMARY_400": "#E3ECF8",
+    "PRIMARY_460": "#151D30",
+    "PRIMARY_500": "#4269A5",
+    "PRIMARY_530": "#151D30",
+    "PRIMARY_600": "#080B14",
+    "PRIMARY_630": "#0E1424",
+    "PRIMARY_645": "#0E1424",
+    "PRIMARY_660": "#0E1424",
+    "PRIMARY_700": "#0E1424",
+    "PRIMARY_730": "#0E1424",
+    "PRIMARY_800": "#0E1424",
+    "GUILD_BOOSTING_PINK": "#4269A5",
+    "GUILD_BOOSTING_PURPLE": "#4269A5",
+    "GUILD_BOOSTING_PURPLE_FOR_GRADIENTS": "#4269A5",
+    "ROLE_DEFAULT": "#151D30",
+    "WHITE_500": "#E3ECF8",
+    "WHITE_630": "#C5D6ED"
+  },
+  "fonts": {
+    "ABCGintoNord-ExtraBold": "https://github.com/Quinxxxx/Meloso/blob/main/Meloso-Bold.ttf?raw=1",
+    "ggsans-Bold": "https://github.com/Quinxxxx/Meloso/blob/main/Meloso-Bold.ttf?raw=1",
+    "ggsans-BoldItalic": "https://github.com/Quinxxxx/Meloso/blob/main/Meloso-BoldItalic.ttf?raw=1",
+    "ggsans-ExtraBold": "https://github.com/Quinxxxx/Meloso/blob/main/Meloso-Bold.ttf?raw=1",
+    "ggsans-ExtraBoldItalic": "https://github.com/Quinxxxx/Meloso/blob/main/Meloso-BoldItalic.ttf?raw=1",
+    "ggsans-Medium": "https://github.com/VodkaXMartini/images/raw/main/Roboto-Regular.ttf?raw=1",
+    "ggsans-MediumItalic": "https://github.com/VodkaXMartini/images/raw/main/Roboto-Regular.ttf?raw=1",
+    "ggsans-Normal": "https://github.com/VodkaXMartini/images/raw/main/Roboto-Regular.ttf?raw=1",
+    "ggsans-NormalItalic": "https://github.com/VodkaXMartini/images/raw/main/Roboto-Regular.ttf?raw=1",
+    "ggsans-Semibold": "https://github.com/VodkaXMartini/images/raw/main/Roboto-Regular.ttf?raw=1",
+    "ggsans-SemiboldItalic": "https://github.com/VodkaXMartini/images/raw/main/Roboto-Regular.ttf?raw=1",
+    "NotoSans-Bold": "https://github.com/VodkaXMartini/images/raw/main/Roboto-Regular.ttf?raw=1",
+    "NotoSans-ExtraBold": "https://github.com/VodkaXMartini/images/raw/main/Roboto-Regular.ttf?raw=1",
+    "NotoSans-Medium": "https://github.com/VodkaXMartini/images/raw/main/Roboto-Regular.ttf?raw=1",
+    "NotoSans-Normal": "https://github.com/VodkaXMartini/images/raw/main/Roboto-Regular.ttf?raw=1",
+    "NotoSans-NormalItalic": "https://github.com/VodkaXMartini/images/raw/main/Roboto-Regular.ttf?raw=1",
+    "NotoSans-Semibold": "https://github.com/Quinxxxx/Meloso/blob/main/Meloso-Medium.ttf?raw=1",
+    "SourceCodePro-Semibold": "https://github.com/Quinxxxx/Meloso/blob/main/Meloso-Medium.ttf?raw=1"
+  },
+  "plus": {
+    "version": 0,
+    "mentionLineColor": "#78A9E8",
+    "customIconOverlays": true,
+    "customMessageMentionLineColor": true,
+    "icons": {
+      "ic_new_pins": [
+        "#78A9E8"
+      ],
+      "reply_bar": [
+        "#78A9E8"
+      ],
+      "mention_pill": [
+        "#78A9E8"
+      ],
+      "mention_line": [
+        "#78A9E8"
+      ],
+      "StatusOnline": [
+        "#78A9E8"
+      ],
+      "StatusMobileOnline": [
+        "#78A9E8"
+      ],
+      "StatusIdle": [
+        "#E3ECF8"
+      ],
+      "StatusDND": [
+        "#E5484D"
+      ],
+      "StatusOffline": [
+        "#263B60"
+      ],
+      "StatusStreaming": [
+        "#4269A5"
+      ]
+    },
+    "themes+": {
+      "customIconOverlays": true,
+      "customMessageMentionLineColor": true
+    },
+    "customOverlays": true
+  },
+  "spec": 2,
+  "background": {
+    "url": "https://example.com/your-gif.gif",
+    "alpha": 0.5,
+    "blur": 0.3
+  }
+}
